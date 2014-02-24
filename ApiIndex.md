@@ -49,3 +49,6 @@ API Index
         * [[Mailer|Sentinel-Mailers-Mailer]]
         * [[UserMailer|Sentinel-Mailers-UserMailer]]
 
+----
+These docs were generated using [PHPDoc](http://www.phpdoc.org/) and [PHPdoc-MD](https://github.com/evert/phpdoc-md). 
+
