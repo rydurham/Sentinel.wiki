@@ -1,0 +1,51 @@
+API Index
+=========
+
+* Sentinel
+    * Sentinel\Service
+        * Sentinel\Service\Form
+            * Sentinel\Service\Form\SuspendUser
+                * [SuspendUserForm](Sentinel-Service-Form-SuspendUser-SuspendUserForm.md)
+                * [SuspendUserFormLaravelValidator](Sentinel-Service-Form-SuspendUser-SuspendUserFormLaravelValidator.md)
+            * Sentinel\Service\Form\ForgotPassword
+                * [ForgotPasswordForm](Sentinel-Service-Form-ForgotPassword-ForgotPasswordForm.md)
+                * [ForgotPasswordFormLaravelValidator](Sentinel-Service-Form-ForgotPassword-ForgotPasswordFormLaravelValidator.md)
+            * Sentinel\Service\Form\Login
+                * [LoginFormLaravelValidator](Sentinel-Service-Form-Login-LoginFormLaravelValidator.md)
+                * [LoginForm](Sentinel-Service-Form-Login-LoginForm.md)
+            * Sentinel\Service\Form\User
+                * [UserFormLaravelValidator](Sentinel-Service-Form-User-UserFormLaravelValidator.md)
+                * [UserForm](Sentinel-Service-Form-User-UserForm.md)
+            * Sentinel\Service\Form\ChangePassword
+                * [ChangePasswordFormLaravelValidator](Sentinel-Service-Form-ChangePassword-ChangePasswordFormLaravelValidator.md)
+                * [ChangePasswordForm](Sentinel-Service-Form-ChangePassword-ChangePasswordForm.md)
+            * Sentinel\Service\Form\Register
+                * [RegisterFormLaravelValidator](Sentinel-Service-Form-Register-RegisterFormLaravelValidator.md)
+                * [RegisterForm](Sentinel-Service-Form-Register-RegisterForm.md)
+            * Sentinel\Service\Form\Group
+                * [GroupForm](Sentinel-Service-Form-Group-GroupForm.md)
+                * [GroupFormLaravelValidator](Sentinel-Service-Form-Group-GroupFormLaravelValidator.md)
+            * Sentinel\Service\Form\ResendActivation
+                * [ResendActivationFormLaravelValidator](Sentinel-Service-Form-ResendActivation-ResendActivationFormLaravelValidator.md)
+                * [ResendActivationForm](Sentinel-Service-Form-ResendActivation-ResendActivationForm.md)
+            * [FormServiceProvider](Sentinel-Service-Form-FormServiceProvider.md)
+        * Sentinel\Service\Validation
+            * [AbstractLaravelValidator](Sentinel-Service-Validation-AbstractLaravelValidator.md)
+            * [ValidableInterface](Sentinel-Service-Validation-ValidableInterface.md)
+    * Sentinel\Repo
+        * Sentinel\Repo\User
+            * [SentryUser](Sentinel-Repo-User-SentryUser.md)
+            * [UserInterface](Sentinel-Repo-User-UserInterface.md)
+        * [RepoAbstract](Sentinel-Repo-RepoAbstract.md)
+        * Sentinel\Repo\Session
+            * [SessionInterface](Sentinel-Repo-Session-SessionInterface.md)
+            * [SentrySession](Sentinel-Repo-Session-SentrySession.md)
+        * Sentinel\Repo\Group
+            * [SentryGroup](Sentinel-Repo-Group-SentryGroup.md)
+            * [GroupInterface](Sentinel-Repo-Group-GroupInterface.md)
+        * [RepoServiceProvider](Sentinel-Repo-RepoServiceProvider.md)
+    * [SentinelServiceProvider](Sentinel-SentinelServiceProvider.md)
+    * Sentinel\Mailers
+        * [Mailer](Sentinel-Mailers-Mailer.md)
+        * [UserMailer](Sentinel-Mailers-UserMailer.md)
+
