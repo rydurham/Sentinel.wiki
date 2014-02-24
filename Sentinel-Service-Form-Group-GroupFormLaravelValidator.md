@@ -8,7 +8,7 @@ Sentinel\Service\Form\Group\GroupFormLaravelValidator
 
 * Class name: GroupFormLaravelValidator
 * Namespace: Sentinel\Service\Form\Group
-* Parent class: [Sentinel\Service\Validation\AbstractLaravelValidator](Sentinel-Service-Validation-AbstractLaravelValidator.md)
+* Parent class: [[Sentinel\Service\Validation\AbstractLaravelValidator|Sentinel-Service-Validation-AbstractLaravelValidator]]
 
 
 
@@ -42,7 +42,7 @@ Validator
 
 
 * Visibility: **protected**
-* This property is defined by [Sentinel\Service\Validation\AbstractLaravelValidator](Sentinel-Service-Validation-AbstractLaravelValidator.md)
+* This property is defined by [[Sentinel\Service\Validation\AbstractLaravelValidator|Sentinel-Service-Validation-AbstractLaravelValidator]]
 
 
 ### $data
@@ -56,7 +56,7 @@ Validation data key => value array
 
 
 * Visibility: **protected**
-* This property is defined by [Sentinel\Service\Validation\AbstractLaravelValidator](Sentinel-Service-Validation-AbstractLaravelValidator.md)
+* This property is defined by [[Sentinel\Service\Validation\AbstractLaravelValidator|Sentinel-Service-Validation-AbstractLaravelValidator]]
 
 
 ### $errors
@@ -70,7 +70,7 @@ Validation errors
 
 
 * Visibility: **protected**
-* This property is defined by [Sentinel\Service\Validation\AbstractLaravelValidator](Sentinel-Service-Validation-AbstractLaravelValidator.md)
+* This property is defined by [[Sentinel\Service\Validation\AbstractLaravelValidator|Sentinel-Service-Validation-AbstractLaravelValidator]]
 
 
 ### $messages
@@ -84,7 +84,7 @@ Custom Validation Messages
 
 
 * Visibility: **protected**
-* This property is defined by [Sentinel\Service\Validation\AbstractLaravelValidator](Sentinel-Service-Validation-AbstractLaravelValidator.md)
+* This property is defined by [[Sentinel\Service\Validation\AbstractLaravelValidator|Sentinel-Service-Validation-AbstractLaravelValidator]]
 
 
 Methods
@@ -102,7 +102,7 @@ mixed Sentinel\Service\Validation\AbstractLaravelValidator::\Sentinel\Service\Va
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Service\Validation\AbstractLaravelValidator](Sentinel-Service-Validation-AbstractLaravelValidator.md)
+* This method is defined by [[Sentinel\Service\Validation\AbstractLaravelValidator|Sentinel-Service-Validation-AbstractLaravelValidator]]
 
 #### Arguments
 
@@ -121,7 +121,7 @@ Set data to validate
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Service\Validation\AbstractLaravelValidator](Sentinel-Service-Validation-AbstractLaravelValidator.md)
+* This method is defined by [[Sentinel\Service\Validation\AbstractLaravelValidator|Sentinel-Service-Validation-AbstractLaravelValidator]]
 
 #### Arguments
 
@@ -140,7 +140,7 @@ Validation passes or fails
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Service\Validation\AbstractLaravelValidator](Sentinel-Service-Validation-AbstractLaravelValidator.md)
+* This method is defined by [[Sentinel\Service\Validation\AbstractLaravelValidator|Sentinel-Service-Validation-AbstractLaravelValidator]]
 
 
 
@@ -155,7 +155,7 @@ Return errors, if any
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Service\Validation\AbstractLaravelValidator](Sentinel-Service-Validation-AbstractLaravelValidator.md)
+* This method is defined by [[Sentinel\Service\Validation\AbstractLaravelValidator|Sentinel-Service-Validation-AbstractLaravelValidator]]
 
 
 
@@ -170,7 +170,7 @@ Add data to validate against
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Service\Validation\ValidableInterface](Sentinel-Service-Validation-ValidableInterface.md)
+* This method is defined by [[Sentinel\Service\Validation\ValidableInterface|Sentinel-Service-Validation-ValidableInterface]]
 
 #### Arguments
 
@@ -189,7 +189,7 @@ Test if validation passes
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Service\Validation\ValidableInterface](Sentinel-Service-Validation-ValidableInterface.md)
+* This method is defined by [[Sentinel\Service\Validation\ValidableInterface|Sentinel-Service-Validation-ValidableInterface]]
 
 
 
@@ -204,6 +204,6 @@ Retreive validation errors
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Service\Validation\ValidableInterface](Sentinel-Service-Validation-ValidableInterface.md)
+* This method is defined by [[Sentinel\Service\Validation\ValidableInterface|Sentinel-Service-Validation-ValidableInterface]]
 
 

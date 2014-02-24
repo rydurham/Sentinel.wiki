@@ -74,8 +74,8 @@ mixed Sentinel\Service\Form\Group\GroupForm::\Sentinel\Service\Form\Group\GroupF
 
 #### Arguments
 
-* $validator **[Sentinel\Service\Validation\ValidableInterface](Sentinel-Service-Validation-ValidableInterface.md)**
-* $group **[Sentinel\Repo\Group\GroupInterface](Sentinel-Repo-Group-GroupInterface.md)**
+* $validator **[[Sentinel\Service\Validation\ValidableInterface|Sentinel-Service-Validation-ValidableInterface]]**
+* $group **[[Sentinel\Repo\Group\GroupInterface|Sentinel-Repo-Group-GroupInterface]]**
 
 
 

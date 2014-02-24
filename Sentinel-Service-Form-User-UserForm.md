@@ -74,8 +74,8 @@ mixed Sentinel\Service\Form\User\UserForm::\Sentinel\Service\Form\User\UserForm:
 
 #### Arguments
 
-* $validator **[Sentinel\Service\Validation\ValidableInterface](Sentinel-Service-Validation-ValidableInterface.md)**
-* $user **[Sentinel\Repo\User\UserInterface](Sentinel-Repo-User-UserInterface.md)**
+* $validator **[[Sentinel\Service\Validation\ValidableInterface|Sentinel-Service-Validation-ValidableInterface]]**
+* $user **[[Sentinel\Repo\User\UserInterface|Sentinel-Repo-User-UserInterface]]**
 
 
 

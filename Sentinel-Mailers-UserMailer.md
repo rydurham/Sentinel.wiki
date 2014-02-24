@@ -104,11 +104,8 @@ mixed Sentinel\Mailers\Mailer::\Sentinel\Mailers\Mailer::sendTo()($email, $subje
 ```
 
 
-
-
-
 * Visibility: **public**
-* This method is defined by [Sentinel\Mailers\Mailer](Sentinel-Mailers-Mailer.md)
+* This method is defined by [[Sentinel\Mailers\Mailer|Sentinel-Mailers-Mailer]
 
 #### Arguments
 

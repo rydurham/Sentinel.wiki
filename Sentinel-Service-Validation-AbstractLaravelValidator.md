@@ -9,7 +9,7 @@ Sentinel\Service\Validation\AbstractLaravelValidator
 * Class name: AbstractLaravelValidator
 * Namespace: Sentinel\Service\Validation
 * This is an **abstract** class
-* This class implements: [Sentinel\Service\Validation\ValidableInterface](Sentinel-Service-Validation-ValidableInterface.md)
+* This class implements: [[Sentinel\Service\Validation\ValidableInterface|Sentinel-Service-Validation-ValidableInterface]]
 
 
 
@@ -162,7 +162,7 @@ Add data to validate against
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Service\Validation\ValidableInterface](Sentinel-Service-Validation-ValidableInterface.md)
+* This method is defined by [[Sentinel\Service\Validation\ValidableInterface|Sentinel-Service-Validation-ValidableInterface]]
 
 #### Arguments
 
@@ -181,7 +181,7 @@ Test if validation passes
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Service\Validation\ValidableInterface](Sentinel-Service-Validation-ValidableInterface.md)
+* This method is defined by [[Sentinel\Service\Validation\ValidableInterface|Sentinel-Service-Validation-ValidableInterface]]
 
 
 
@@ -196,6 +196,6 @@ Retreive validation errors
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Service\Validation\ValidableInterface](Sentinel-Service-Validation-ValidableInterface.md)
+* This method is defined by [[Sentinel\Service\Validation\ValidableInterface|Sentinel-Service-Validation-ValidableInterface]]
 
 

@@ -74,8 +74,8 @@ mixed Sentinel\Service\Form\Login\LoginForm::\Sentinel\Service\Form\Login\LoginF
 
 #### Arguments
 
-* $validator **[Sentinel\Service\Validation\ValidableInterface](Sentinel-Service-Validation-ValidableInterface.md)**
-* $session **[Sentinel\Repo\Session\SessionInterface](Sentinel-Repo-Session-SessionInterface.md)**
+* $validator **[[Sentinel\Service\Validation\ValidableInterface|Sentinel-Service-Validation-ValidableInterface]]**
+* $session **[[Sentinel\Repo\Session\SessionInterface|Sentinel-Repo-Session-SessionInterface]]**
 
 
 

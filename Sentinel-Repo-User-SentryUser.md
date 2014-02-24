@@ -8,8 +8,8 @@ Sentinel\Repo\User\SentryUser
 
 * Class name: SentryUser
 * Namespace: Sentinel\Repo\User
-* Parent class: [Sentinel\Repo\RepoAbstract](Sentinel-Repo-RepoAbstract.md)
-* This class implements: [Sentinel\Repo\User\UserInterface](Sentinel-Repo-User-UserInterface.md)
+* Parent class: [[Sentinel\Repo\RepoAbstract|Sentinel-Repo-RepoAbstract]]
+* This class implements: [[Sentinel\Repo\User\UserInterface|Sentinel-Repo-User-UserInterface]]
 
 
 
@@ -335,7 +335,7 @@ Store a newly created resource in storage.
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\User\UserInterface](Sentinel-Repo-User-UserInterface.md)
+* This method is defined by [[Sentinel\Repo\User\UserInterface|Sentinel-Repo-User-UserInterface]]
 
 #### Arguments
 
@@ -354,7 +354,7 @@ Update the specified resource in storage.
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\User\UserInterface](Sentinel-Repo-User-UserInterface.md)
+* This method is defined by [[Sentinel\Repo\User\UserInterface|Sentinel-Repo-User-UserInterface]]
 
 #### Arguments
 
@@ -373,7 +373,7 @@ Remove the specified resource from storage.
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\User\UserInterface](Sentinel-Repo-User-UserInterface.md)
+* This method is defined by [[Sentinel\Repo\User\UserInterface|Sentinel-Repo-User-UserInterface]]
 
 #### Arguments
 
@@ -392,7 +392,7 @@ Return a specific user from the given id
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\User\UserInterface](Sentinel-Repo-User-UserInterface.md)
+* This method is defined by [[Sentinel\Repo\User\UserInterface|Sentinel-Repo-User-UserInterface]]
 
 #### Arguments
 
@@ -411,6 +411,6 @@ Return all the registered users
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\User\UserInterface](Sentinel-Repo-User-UserInterface.md)
+* This method is defined by [[Sentinel\Repo\User\UserInterface|Sentinel-Repo-User-UserInterface]]
 
 

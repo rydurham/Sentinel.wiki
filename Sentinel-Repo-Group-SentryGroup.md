@@ -8,8 +8,8 @@ Sentinel\Repo\Group\SentryGroup
 
 * Class name: SentryGroup
 * Namespace: Sentinel\Repo\Group
-* Parent class: [Sentinel\Repo\RepoAbstract](Sentinel-Repo-RepoAbstract.md)
-* This class implements: [Sentinel\Repo\Group\GroupInterface](Sentinel-Repo-Group-GroupInterface.md)
+* Parent class: [[Sentinel\Repo\RepoAbstract|Sentinel-Repo-RepoAbstract]]
+* This class implements: [[Sentinel\Repo\Group\GroupInterface|Sentinel-Repo-Group-GroupInterface]]
 
 
 
@@ -168,7 +168,7 @@ Store a newly created resource in storage.
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\Group\GroupInterface](Sentinel-Repo-Group-GroupInterface.md)
+* This method is defined by [[Sentinel\Repo\Group\GroupInterface|Sentinel-Repo-Group-GroupInterface]]
 
 #### Arguments
 
@@ -187,7 +187,7 @@ Update the specified resource in storage.
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\Group\GroupInterface](Sentinel-Repo-Group-GroupInterface.md)
+* This method is defined by [[Sentinel\Repo\Group\GroupInterface|Sentinel-Repo-Group-GroupInterface]]
 
 #### Arguments
 
@@ -206,7 +206,7 @@ Remove the specified resource from storage.
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\Group\GroupInterface](Sentinel-Repo-Group-GroupInterface.md)
+* This method is defined by [[Sentinel\Repo\Group\GroupInterface|Sentinel-Repo-Group-GroupInterface]]
 
 #### Arguments
 
@@ -225,7 +225,7 @@ Return a specific user by a given id
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\Group\GroupInterface](Sentinel-Repo-Group-GroupInterface.md)
+* This method is defined by [[Sentinel\Repo\Group\GroupInterface|Sentinel-Repo-Group-GroupInterface]]
 
 #### Arguments
 
@@ -244,7 +244,7 @@ Return a specific user by a given name
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\Group\GroupInterface](Sentinel-Repo-Group-GroupInterface.md)
+* This method is defined by [[Sentinel\Repo\Group\GroupInterface|Sentinel-Repo-Group-GroupInterface]]
 
 #### Arguments
 
@@ -263,6 +263,6 @@ Return all the registered users
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\Group\GroupInterface](Sentinel-Repo-Group-GroupInterface.md)
+* This method is defined by [[Sentinel\Repo\Group\GroupInterface|Sentinel-Repo-Group-GroupInterface]]
 
 

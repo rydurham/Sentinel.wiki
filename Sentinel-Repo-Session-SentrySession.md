@@ -8,8 +8,8 @@ Sentinel\Repo\Session\SentrySession
 
 * Class name: SentrySession
 * Namespace: Sentinel\Repo\Session
-* Parent class: [Sentinel\Repo\RepoAbstract](Sentinel-Repo-RepoAbstract.md)
-* This class implements: [Sentinel\Repo\Session\SessionInterface](Sentinel-Repo-Session-SessionInterface.md)
+* Parent class: [[Sentinel\Repo\RepoAbstract|Sentinel-Repo-RepoAbstract]]
+* This class implements: [[Sentinel\Repo\Session\SessionInterface|Sentinel-Repo-Session-SessionInterface]]
 
 
 
@@ -109,7 +109,7 @@ Store a newly created resource in storage.
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\Session\SessionInterface](Sentinel-Repo-Session-SessionInterface.md)
+* This method is defined by [[Sentinel\Repo\Session\SessionInterface|Sentinel-Repo-Session-SessionInterface]]
 
 #### Arguments
 
@@ -128,6 +128,6 @@ Remove the specified resource from storage.
 
 
 * Visibility: **public**
-* This method is defined by [Sentinel\Repo\Session\SessionInterface](Sentinel-Repo-Session-SessionInterface.md)
+* This method is defined by [[Sentinel\Repo\Session\SessionInterface|Sentinel-Repo-Session-SessionInterface]]
 
 
