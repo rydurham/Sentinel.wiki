@@ -1,5 +1,3 @@
-### Events
-
 Sentinel triggers events when certain actions are taken - you can extend the package's behaviour by setting up your own [event listeners](http://laravel.com/docs/events) to provide custom functionality. 
 
 These are the events triggered by Sentinel:
