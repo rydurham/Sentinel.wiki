@@ -2,7 +2,7 @@
 
 Sentinel triggers events when certain actions are taken - you can extend the package's behaviour by setting up your own [event listeners](http://laravel.com/docs/events) to provide custom functionality. 
 
-These are the events triggered by Sentinel. 
+These are the events triggered by Sentinel:
 
 | Event Name                   |  Available Data    |
 | -----------------------------|------------------- |
@@ -24,7 +24,7 @@ These are the events triggered by Sentinel.
 | sentinel.group.destroyed     | groupId |
 
 
-## Default Listeners: 
+### Default Listeners: 
 As of version 1.4, Sentinel has these built in listeners.  They can be deactivated by creating another listener with a higher priority that returns ```false```. 
 
 __User Mailer Event Listeners__
