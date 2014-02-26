@@ -1,4 +1,4 @@
-## Database Seeds
+### Database Seeds
 The seeds provided by the repo will create two groups and two user accounts.
 
 __Groups__
