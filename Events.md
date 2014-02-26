@@ -5,7 +5,7 @@ Sentinel triggers events when certain actions are taken - you can extend the pac
 These are the events triggered by Sentinel. 
 
 | Event Name                   |  Available Data    |
-| ------------------------------------------------- |
+| -----------------------------|------------------- |
 | sentinel.user.login          | userId, email      |
 | sentinel.user.logout         |                    |
 | sentinel.user.registered     | userId, email, activationCode |
