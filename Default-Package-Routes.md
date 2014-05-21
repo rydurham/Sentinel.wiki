@@ -23,10 +23,10 @@ These are the routes provided by Sentinel, as of v1.1:
 | GET users                                          | users.index                   | Sentinel\UserController@index      |
 | GET users/create                                   | users.create                  | Sentinel\UserController@create     |
 | POST users                                         | users.store                   | Sentinel\UserController@store      |
+| POST users/add                                     | users.add                     | Sentinel\UserController@add        |
 | GET users/{users}                                  | users.show                    | Sentinel\UserController@show       |
 | GET users/{users}/edit                             | users.edit                    | Sentinel\UserController@edit       |
 | PUT users/{users}                                  | users.update                  | Sentinel\UserController@update     |
-| PATCH users/{users}                                |                               | Sentinel\UserController@update     |
 | DELETE users/{users}                               | users.destroy                 | Sentinel\UserController@destroy    |
 | GET groups                                         | groups.index                  | Sentinel\GroupController@index     |
 | GET groups/create                                  | groups.create                 | Sentinel\GroupController@create    |
