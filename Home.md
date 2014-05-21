@@ -1,5 +1,5 @@
 ### Configuration Options
-There are several aspects of Sentinels functionality that can be altered by changing the provided config file.  To make edits, make sure you publish the config file first: 
+There are several aspects of Sentinel's functionality that can be altered by changing the provided config file.  To make edits, make sure you publish the config file first: 
 
 ```bash
 php artisan config:publish rydurham/sentinel
