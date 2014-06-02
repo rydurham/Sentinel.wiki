@@ -35,10 +35,10 @@ $events->listen('user.newpassword', 'Sentinel\Mailers\UserMailer@newPassword', 1
 
 __User Login Event Listener__
 ```php
-Event::listen('sentinel.user.login', function($userId, $email)
+Event::listen('sentinel.user.login', function($user)
 {
-    Session::put('userId', $userId);
-    Session::put('email', $email);
+    Session::put('userId', $user->id);
+    Session::put('email', $user->email);
 }, 10);
 ```
 
