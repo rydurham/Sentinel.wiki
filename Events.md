@@ -4,7 +4,7 @@ These are the events triggered by Sentinel:
 
 | Event Name                   |  Available Data    |
 | -----------------------------|------------------- |
-| sentinel.user.login          | userId, email      |
+| sentinel.user.login          | Full User Object     |
 | sentinel.user.logout         |                    |
 | sentinel.user.registered     | userId, email, activationCode |
 | sentinel.user.updated        | userId             |
