@@ -30,3 +30,6 @@ The built in [[Events & Listeners| Events ]] provided by the pacakge.
 
 ### API Documentation
 If you are looking to explore the basic structure of the code, [[you can view it here|ApiIndex]]. 
+
+### Version History
+[[Viewable here. | History ]]
