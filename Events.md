@@ -6,7 +6,7 @@ These are the events triggered by Sentinel:
 | -----------------------------|------------------- |
 | sentinel.user.login          | Full User Object     |
 | sentinel.user.logout         |                    |
-| sentinel.user.registered     | userId, email, activationCode |
+| sentinel.user.registered     | Full User Object |
 | sentinel.user.updated        | userId             |
 | sentinel.user.destroyed      | userId             |
 | sentinel.user.activated      | userId |
