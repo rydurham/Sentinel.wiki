@@ -1,3 +1,5 @@
+* __1.4.11__ Remove redundant email->unique in User migration, Added byEmail() function to User Repo
+* __1.4.10__ Allow for login via username, Pass user object to sentinel.user.registered event
 * __1.4.9__ Updated for Laravel 4.2.  Also, pass complete user object to event listeners when appropriate. 
 * __1.4.8__ Allow for the use of Sentry 2.1.*
 * __1.4.7__ Bug Fix
