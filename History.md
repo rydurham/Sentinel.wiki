@@ -1,3 +1,4 @@
+* __1.4.13__ Allow Groups with no Permissions, Added name for 'users/create' route
 * __1.4.12__ Add username to create user form, Move user events to user repo. Add Username field to User views, Return User object from UserRepo->create() method
 * __1.4.11__ Remove redundant email->unique in User migration, Added byEmail() function to User Repo
 * __1.4.10__ Allow for login via username, Pass user object to sentinel.user.registered event
